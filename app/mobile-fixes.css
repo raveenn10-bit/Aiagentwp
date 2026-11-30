@@ -51,6 +51,41 @@ html {
   bottom: calc(10px + env(safe-area-inset-bottom));
 }
 
+.mode-switch {
+  width: min(300px, 100%);
+  margin: 14px auto 0;
+  padding: 4px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  border: 1px solid #29455f;
+  border-radius: 14px;
+  background: #071420;
+}
+
+.mode-switch button {
+  border: 0;
+  border-radius: 10px;
+  padding: 9px;
+  color: #86a1b6;
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  font-weight: 750;
+}
+
+.mode-switch button.active {
+  color: #06151a;
+  background: linear-gradient(135deg, var(--cyan), var(--green));
+}
+
+.manual-card { max-width: 640px; margin: 12px auto; }
+.manual-card h2 { display: flex; align-items: center; gap: 7px; }
+.instruction { display: flex; align-items: center; gap: 8px; padding: 11px 0; border-top: 1px solid #183047; }
+.instruction .btn { flex: 0 0 auto; padding: 8px 12px; }
+
 @media (max-width: 520px) {
   .hero { padding: 14px 0 2px; }
   .hero h1 { font-size: 24px; margin: 6px 0; }
