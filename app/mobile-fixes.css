@@ -86,6 +86,40 @@ html {
 .instruction { display: flex; align-items: center; gap: 8px; padding: 11px 0; border-top: 1px solid #183047; }
 .instruction .btn { flex: 0 0 auto; padding: 8px 12px; }
 
+.recipient-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  padding: 4px;
+  margin-bottom: 12px;
+  border: 1px solid #29455f;
+  border-radius: 13px;
+  background: #071420;
+}
+
+.recipient-switch button {
+  border: 0;
+  border-radius: 9px;
+  padding: 9px 7px;
+  background: transparent;
+  color: #89a1b9;
+  font-weight: 750;
+}
+
+.recipient-switch button.active {
+  background: #16453f;
+  color: #7aebcc;
+}
+
+.direct-number { padding: 2px 0 12px; }
+
+.send-actions { display: grid; grid-template-columns: auto 1fr auto; gap: 7px; margin-top: 10px; }
+.btn.whatsapp { background: linear-gradient(135deg, #25d366, #35e2a2); color: #04150d; }
+@media (max-width: 420px) {
+  .send-actions { grid-template-columns: 1fr 1fr; }
+  .send-actions .whatsapp { grid-column: 1 / -1; grid-row: 1; }
+}
+
 @media (max-width: 520px) {
   .hero { padding: 14px 0 2px; }
   .hero h1 { font-size: 24px; margin: 6px 0; }
