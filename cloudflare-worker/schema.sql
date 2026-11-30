@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS contacts(id TEXT PRIMARY KEY,user_id TEXT NOT NULL,name TEXT NOT NULL,phone TEXT NOT NULL,aliases TEXT,created_at TEXT DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS tasks(id TEXT PRIMARY KEY,user_id TEXT NOT NULL,text TEXT NOT NULL,recipient_id TEXT,scheduled_at TEXT NOT NULL,status TEXT DEFAULT 'pending',created_at TEXT DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS messages(id TEXT PRIMARY KEY,user_id TEXT NOT NULL,recipient_id TEXT,message TEXT NOT NULL,status TEXT NOT NULL,meta_message_id TEXT,scheduled_at TEXT,created_at TEXT DEFAULT CURRENT_TIMESTAMP);
+CREATE INDEX IF NOT EXISTS idx_tasks_due ON tasks(status,scheduled_at);

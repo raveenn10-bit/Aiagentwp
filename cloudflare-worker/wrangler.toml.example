@@ -1,0 +1,15 @@
+name = "apex-ai-api"
+main = "src/index.ts"
+compatibility_date = "2026-11-30"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "apex-ai"
+database_id = "YOUR_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "apex-ai-media"
+
+[triggers]
+crons = ["* * * * *"]

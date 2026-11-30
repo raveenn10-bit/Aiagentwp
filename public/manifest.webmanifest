@@ -1,0 +1,10 @@
+{
+  "name":"Apex AI Personal Voice Assistant",
+  "short_name":"Apex AI",
+  "start_url":"/",
+  "display":"standalone",
+  "background_color":"#050c18",
+  "theme_color":"#07111f",
+  "description":"Private Sinhala and English AI voice assistant",
+  "icons":[{"src":"/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
