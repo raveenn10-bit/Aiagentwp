@@ -10,7 +10,7 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Default prototype PIN (only when `APEX_ACCESS_PIN` is unset): `2609`. Replace it and `SESSION_SECRET` before production.
+Set both `APEX_ACCESS_PIN` and a long random `SESSION_SECRET`; the app refuses sign-in if either is missing.
 
 ## Integration status
 
