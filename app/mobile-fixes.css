@@ -1,0 +1,67 @@
+html {
+  scroll-padding-top: 74px;
+}
+
+.shell {
+  padding-top: calc(14px + env(safe-area-inset-top));
+  padding-bottom: calc(104px + env(safe-area-inset-bottom));
+}
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 15;
+  padding: 6px 0 10px;
+  background: linear-gradient(180deg, #06101ef2 72%, transparent);
+  backdrop-filter: blur(12px);
+}
+
+.orb-wrap {
+  height: 166px;
+  transition: height 0.25s ease;
+}
+
+.orb-wrap.compact {
+  height: 118px;
+}
+
+.orb-wrap.compact .orb {
+  width: 88px;
+  height: 88px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border-radius: 12px;
+}
+
+.status > button {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  padding: 3px;
+  display: grid;
+  place-items: center;
+}
+
+.bottom {
+  bottom: calc(10px + env(safe-area-inset-bottom));
+}
+
+@media (max-width: 520px) {
+  .hero { padding: 14px 0 2px; }
+  .hero h1 { font-size: 24px; margin: 6px 0; }
+  .hero p { font-size: 13px; }
+  .card { border-radius: 20px; padding: 15px; margin: 11px 0; }
+  .record { width: 62px; height: 62px; }
+  .row { gap: 7px; }
+  .btn { padding: 11px 10px; }
+  .bottom { width: calc(100% - 20px); padding: 7px; }
+  .nav { min-height: 46px; }
+  .orb-wrap { height: 142px; }
+  .orb-wrap.compact { height: 104px; }
+  .orb-wrap.compact .orb { width: 78px; height: 78px; }
+}
